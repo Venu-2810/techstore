@@ -1,0 +1,18 @@
+.search-bar {
+    display: flex;
+    gap:80px;
+    margin-bottom: 16px;
+}
+
+.search-input {
+    flex: 1;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.search-select {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
